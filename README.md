@@ -84,8 +84,12 @@ Idea y proyecto: [AlirioJF](https://github.com/AlirioJF).
 
 Modelo 3D, imágenes, vídeo y textos hechos con ayuda de [Claude](https://claude.ai), de Anthropic.
 
+Música del vídeo: extracto de [Cumbia Colombiana](https://pixabay.com/music/world-cumbia-colombiana-2713/), de JuliusH, en Pixabay.
+
 ## Licencia
 
 [CC BY-NC-SA 4.0](LICENSE.md): puedes compartirlo y modificarlo si citas al autor, no lo vendes y mantienes la misma licencia.
+
+La música del vídeo no entra en esta licencia; se usa con la [licencia de contenido de Pixabay](https://pixabay.com/service/license-summary/).
 
 ¡Feliz año y buen provecho!
