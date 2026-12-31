@@ -78,6 +78,12 @@ Son medidas del modelo 3D. Usa film en todos los casos.
 
 Cuéntame cómo te quedó en [Issues](https://github.com/AlirioJF/molde-arepas/issues): si encaja, si se marca el dibujo y qué mejorarías.
 
+## Créditos
+
+Idea y proyecto: [AlirioJF](https://github.com/AlirioJF).
+
+Modelo 3D, imágenes, vídeo y textos hechos con ayuda de [Claude](https://claude.ai), de Anthropic.
+
 ## Licencia
 
 [CC BY-NC-SA 4.0](LICENSE.md): puedes compartirlo y modificarlo si citas al autor, no lo vendes y mantienes la misma licencia.
